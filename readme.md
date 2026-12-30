@@ -8,10 +8,9 @@ A single-screen responsive Flutter app that displays a styled profile card with 
 
 ## Preview
 
-&lt;!-- Upload your narrow mobile preview screenshot to the repo root as screenshot.png --&gt;
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;screenshot.png&quot; alt=&quot;Profile Card App mobile preview&quot; width=&quot;320&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="Screenshot.png" alt="Home menu screen" width="280" />
+</p>
 
 ## Features
 
